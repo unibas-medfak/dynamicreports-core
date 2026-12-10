@@ -73,9 +73,9 @@ public class XyListBuilder extends DimensionComponentBuilder<XyListBuilder, DRXy
         Validate.notNull(x, "x must not be null");
         Validate.notNull(y, "y must not be null");
         Validate.notNull(component, "component must not be null");
-        if (component instanceof DimensionComponentBuilder) {
-            ((DimensionComponentBuilder<?, ?>) component).setWidth(width);
-            ((DimensionComponentBuilder<?, ?>) component).setHeight(height);
+        if (component instanceof DimensionComponentBuilder<?,?> dimensionComponentBuilder) {
+            dimensionComponentBuilder.setWidth(width);
+            dimensionComponentBuilder.setHeight(height);
         }
         getObject().addComponent(x, y, component.getComponent());
         return this;

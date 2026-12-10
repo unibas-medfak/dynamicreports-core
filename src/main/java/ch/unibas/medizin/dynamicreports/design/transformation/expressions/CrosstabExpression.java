@@ -53,8 +53,8 @@ public class CrosstabExpression<T> extends AbstractComplexExpression<T> {
      */
     public CrosstabExpression(DRICrosstab crosstab, DRIExpression<T> expression) {
         this.expression = expression;
-        if (expression instanceof DRIComplexExpression) {
-            for (DRIExpression<?> express : ((DRIComplexExpression<?>) expression).getExpressions()) {
+        if (expression instanceof DRIComplexExpression<?> driComplexExpression) {
+            for (DRIExpression<?> express : driComplexExpression.getExpressions()) {
                 addExpression(express);
             }
         }

@@ -144,8 +144,8 @@ public class ComponentTransform {
      * @throws ch.unibas.medizin.dynamicreports.report.exception.DRException if any.
      */
     protected DRDesignComponent component(final DRIComponent component, final DefaultStyleType defaultStyleType, final ResetType resetType, final DRDesignGroup resetGroup) throws DRException {
-        if (component instanceof DRITextField<?>) {
-            return textField((DRITextField<?>) component, defaultStyleType);
+        if (component instanceof DRITextField<?> driTextField) {
+            return textField(driTextField, defaultStyleType);
         }
         if (component instanceof DRIList driList) {
             return list(driList, defaultStyleType, resetType, resetGroup);

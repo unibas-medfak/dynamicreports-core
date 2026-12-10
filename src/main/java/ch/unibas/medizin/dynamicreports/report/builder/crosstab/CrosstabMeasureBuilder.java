@@ -106,8 +106,8 @@ public class CrosstabMeasureBuilder<T> extends AbstractBuilder<CrosstabMeasureBu
             setDataType(DataTypes.longType());
         } else if (calculation.equals(Calculation.AVERAGE) || calculation.equals(Calculation.STANDARD_DEVIATION) || calculation.equals(Calculation.VARIANCE)) {
             setDataType(DataTypes.doubleType());
-        } else if (expression instanceof DRIField) {
-            setDataType(((DRIField<?>) expression).getDataType());
+        } else if (expression instanceof DRIField<?> driField) {
+            setDataType(driField.getDataType());
         }
     }
 
