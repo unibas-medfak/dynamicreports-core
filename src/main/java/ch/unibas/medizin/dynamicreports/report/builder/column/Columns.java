@@ -75,7 +75,7 @@ public class Columns {
      */
     public static <T> TextColumnBuilder<T> column(final String fieldName, final DRIDataType<? super T, T> dataType) {
         Validate.notNull(dataType, "dataType must not be null");
-        final TextColumnBuilder<T> textColumnBuilder = new TextColumnBuilder<>(DynamicReports.field(fieldName, dataType.getValueClass()));
+        final TextColumnBuilder<T> textColumnBuilder = new TextColumnBuilder<>(DynamicReports.field(fieldName, dataType));
         textColumnBuilder.setDataType(dataType);
         return textColumnBuilder;
     }

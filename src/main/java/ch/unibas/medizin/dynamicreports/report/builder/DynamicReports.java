@@ -152,7 +152,7 @@ public class DynamicReports {
             final DRIDataType<? super T, T> dataType = DataTypes.detectType(valueClass);
             fieldBuilder.setDataType(dataType);
         } catch (final DRException e) {
-            log.error(e.getMessage());
+            log.debug(e.getMessage());
         }
         return fieldBuilder;
     }
