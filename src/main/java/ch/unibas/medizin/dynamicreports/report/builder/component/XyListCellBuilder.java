@@ -58,9 +58,9 @@ public class XyListCellBuilder extends AbstractBuilder<XyListCellBuilder, DRXyLi
      */
     protected XyListCellBuilder(Integer x, Integer y, Integer width, Integer height, ComponentBuilder<?, ?> component) {
         super(new DRXyListCell(x, y, component.build()));
-        if (component instanceof DimensionComponentBuilder) {
-            ((DimensionComponentBuilder<?, ?>) component).setWidth(width);
-            ((DimensionComponentBuilder<?, ?>) component).setHeight(height);
+        if (component instanceof DimensionComponentBuilder<?,?> dimensionComponentBuilder) {
+            dimensionComponentBuilder.setWidth(width);
+            dimensionComponentBuilder.setHeight(height);
         }
     }
 

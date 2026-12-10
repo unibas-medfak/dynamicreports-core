@@ -73,8 +73,8 @@ public class TableOfContentsTransform {
             DRTextField<String> referenceField = new DRTextField<>();
             int level = getLevel(tocHeading);
             DRIExpression<?> labelExpression = tocHeading.getLabelExpression();
-            if (labelExpression == null && component instanceof DRITextField) {
-                labelExpression = ((DRITextField<?>) component).getValueExpression();
+            if (labelExpression == null && component instanceof DRITextField<?> driTextField) {
+                labelExpression = driTextField.getValueExpression();
             }
             if (labelExpression == null) {
                 labelExpression = Expressions.text("");

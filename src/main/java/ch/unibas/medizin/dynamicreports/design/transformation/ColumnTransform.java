@@ -100,8 +100,8 @@ public class ColumnTransform {
                     }
                 }
                 DRDesignComponent detailComponent;
-                if (column instanceof DRIValueColumn<?>) {
-                    detailComponent = detailValueComponent((DRIValueColumn<?>) column);
+                if (column instanceof DRIValueColumn<?> driValueColumn) {
+                    detailComponent = detailValueComponent(driValueColumn);
                 } else if (column instanceof DRIBooleanColumn driBooleanColumn) {
                     detailComponent = detailBooleanComponent(driBooleanColumn);
                 } else {

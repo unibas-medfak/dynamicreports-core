@@ -1000,9 +1000,9 @@ public class TemplateTransform {
                 if (driDimensionComponent.getWidth() != null) {
                     return driDimensionComponent.getWidth();
                 }
-                if (component instanceof DRITextField<?>) {
-                    if (((DRITextField<?>) component).getColumns() != null) {
-                        return StyleResolver.getFontWidth(style, ((DRITextField<?>) component).getColumns());
+                if (component instanceof DRITextField<?> driTextField) {
+                    if (driTextField.getColumns() != null) {
+                        return StyleResolver.getFontWidth(style, driTextField.getColumns());
                     }
                 }
             } else {

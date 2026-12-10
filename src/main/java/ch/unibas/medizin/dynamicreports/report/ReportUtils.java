@@ -117,8 +117,8 @@ public class ReportUtils {
         if (typeArgument instanceof ParameterizedType parameterizedType) {
             return getRawType(parameterizedType.getRawType());
         } else {
-            if (typeArgument instanceof Class<?>) {
-                return (Class<?>) typeArgument;
+            if (typeArgument instanceof Class<?> c) {
+                return c;
             } else {
                 return null;
             }

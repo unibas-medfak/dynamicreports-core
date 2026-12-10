@@ -91,11 +91,11 @@ public class AggregationSubtotalBuilder<T> extends SubtotalBuilder<AggregationSu
             setDataType(DataTypes.longType());
         } else if (calculation.equals(Calculation.AVERAGE) || calculation.equals(Calculation.STANDARD_DEVIATION) || calculation.equals(Calculation.VARIANCE)) {
             setDataType(DataTypes.doubleType());
-        } else if (expression instanceof DRIValueColumn) {
-            setDataType(((DRIValueColumn<?>) expression).getComponent().getDataType());
-            setPattern(((DRIValueColumn<?>) expression).getComponent().getPattern());
-        } else if (expression instanceof DRIField) {
-            setDataType(((DRIField<?>) expression).getDataType());
+        } else if (expression instanceof DRIValueColumn<?> driValueColumn) {
+            setDataType(driValueColumn.getComponent().getDataType());
+            setPattern(driValueColumn.getComponent().getPattern());
+        } else if (expression instanceof DRIField<?> driField) {
+            setDataType(driField.getDataType());
         }
     }
 
